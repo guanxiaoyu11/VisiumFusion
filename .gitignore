@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.bin
+*.duckdb
+*.pod5
+*.bam
+*.npz
+.env

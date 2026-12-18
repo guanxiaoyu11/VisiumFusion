@@ -1,0 +1,13 @@
+-r requirements.txt
+torch
+torchvision
+transformers==4.44.2
+timm
+safetensors
+einops
+duckdb
+h5py
+bamnostic
+pod5
+pyarrow
+requests

@@ -1,0 +1,4 @@
+Region,Median UMIs,Mbp,Plp1,Snap25,All three zero
+Train,130.500,348,150,305,423
+Validation,138.000,473,206,293,330
+Test,149.000,307,158,188,511

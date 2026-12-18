@@ -1,0 +1,4 @@
+Modality,Mean,10th,Median,90th,Bins harmed
+Signal,-0.091,-0.562,-0.078,0.423,339
+Sequence,0.038,-0.167,-0.002,0.295,420
+Image,-0.042,-1.053,0.041,0.809,542

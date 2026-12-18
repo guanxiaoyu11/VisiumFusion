@@ -1,0 +1,9 @@
+Variant,Test,Delta
+Signal only,6.7656,3.4387
+Sequence only,6.5325,3.2055999999999996
+Image only,6.1358,2.8088999999999995
+w/o signal,5.8654,2.5385
+w/o sequence,5.4371,2.1102
+w/o image,5.1485,1.8216
+w/o gating,5.0521,1.7252
+Full model,3.3269,0.0

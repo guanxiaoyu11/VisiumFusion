@@ -1,0 +1,7 @@
+Comparator,MSE,Absolute decrease,Decrease (\%)
+Training mean,3.4241,0.097,2.839
+RGB ridge,3.6969,0.370,10.008
+RGB + grid,4.2388,0.912,21.513
+Late Fusion,4.5675,1.241,27.161
+Early Fusion,5.4676,2.141,39.152
+UNI2-h,6.1358,2.809,45.779

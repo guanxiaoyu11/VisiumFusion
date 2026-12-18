@@ -1,0 +1,20 @@
+component,parameter,value
+Signal,central samples,2048
+Signal,patch size and stride,32
+Signal,state size,8
+Signal,depthwise kernel,4
+Sequence,central bases,256
+Sequence,vocabulary,4096
+Sequence,layers,12
+Sequence,heads,12
+Sequence,width,768
+Histology,crop,32
+Histology,resize,224
+Histology,patch,14
+Histology,registers,8
+Histology,width,1536
+Histology,layers,24
+Histology,heads,24
+Fusion,branch width,32
+Fusion,dropout,0.2
+Fusion,head,96-32-3
